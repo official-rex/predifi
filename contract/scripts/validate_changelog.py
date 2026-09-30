@@ -2,6 +2,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 def validate_changelog(file_path):
     if not os.path.exists(file_path):
         print(f"Error: {file_path} does not exist.")
