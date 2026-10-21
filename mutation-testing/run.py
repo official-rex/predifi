@@ -30,6 +30,8 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "mutation-testing"
 DEFAULT_OUT = HERE / "out"
